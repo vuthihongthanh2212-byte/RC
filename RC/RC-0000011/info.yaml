@@ -1,0 +1,57 @@
+id: RC-0000011
+title: "Tần suất của các lân cận trong (Định lý 11)"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 3, Định lý 11"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Phóng to ngẫu nhiên vào một mảnh con, mỗi lân cận xuất hiện với tần suất nào?"
+claim:
+  - "Bốn mảnh con của mảnh kiểu (a, b) có kiểu (−2a, e₀), (e₀, −2b), (e₀, −2b), (−2b, e₀)."
+  - "Xích Markov hữu hạn, bất khả quy, có đúng một phân phối dừng: tổng các trọng số 2^{−j−1}."
+  - "16 ∤ q: tần suất 1/(2^P − 1) cho (e₀, e₀) và 2^{P−1−j}/(2^P − 1) cho (e₀, e_j), (e_j, e₀)."
+  - "P ≥ 2: hai kiểu (e₀, e₁) và (e₁, e₀) chiếm hơn một nửa."
+
+reasoning: "Kiểm tra trực tiếp tính dừng của trọng số. Tính duy nhất suy từ việc hai phân phối biên bị co qua mỗi bước."
+
+formalization:
+  file: "SlidingTiles/RC0000011.lean"
+  sha256: "65b3af5072d65e362d4813ac4d6647080523c02dbca3a10bbf680718698ba248"
+  namespace: "SlidingIFS"
+  theorems:
+    - "child_type"
+    - "theorem_11"
+    - "explicit_frequencies"
+    - "two_types_majority"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+  - RC-0000003
+  - RC-0000004
+  - RC-0000005
+  - RC-0000006
+  - RC-0000007
+  - RC-0000008
+  - RC-0000009
+  - RC-0000010
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000011/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "\"Tần suất\" là phân phối dừng của xích, như định nghĩa trong bài; định lý ergodic cho đường đi ngẫu nhiên không được hình thức hóa."
+
+possible_extensions: "Entropy của xích theo q."

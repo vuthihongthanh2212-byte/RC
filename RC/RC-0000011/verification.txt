@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000011.lean:444:0: 'SlidingIFS.child_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000011.lean:445:0: 'SlidingIFS.theorem_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000011.lean:446:0: 'SlidingIFS.explicit_frequencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000011.lean:447:0: 'SlidingIFS.two_types_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.child_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.theorem_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.explicit_frequencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.two_types_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: 65b3af5072d65e362d4813ac4d6647080523c02dbca3a10bbf680718698ba248  SlidingTiles/RC0000011.lean
