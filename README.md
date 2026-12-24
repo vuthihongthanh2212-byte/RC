@@ -7,6 +7,7 @@ Bản hình thức hóa Lean 4 của bài báo Mai The Duy, "Interior neighborho
 | RC | Nội dung | Vị trí trong bài | Lean |
 |---|---|---|---|
 | [RC-0000001](RC/RC-0000001/README.md) | Tam giác trượt: attractor, dải, đỉnh, đáy và tính hữu hạn kiểu | Mục 1, công thức (2), sự kiện (i) và (iii) | [RC0000001.lean](SlidingTiles/RC0000001.lean) |
+| [RC-0000002](RC/RC-0000002/README.md) | Chia một hàng thành hai hàng (Bổ đề 1) | Mục 2, Bổ đề 1 và đoạn về F_n | [RC0000002.lean](SlidingTiles/RC0000002.lean) |
 
 Mỗi RC có một commit và một git tag cùng tên. Mỗi thư mục `RC/RC-…` gồm `README.md`, `info.yaml` (vấn đề, khẳng định, lập luận, hình thức hóa, nguồn gốc, kiểm chứng, giới hạn, hướng mở rộng) và `verification.txt`.
 

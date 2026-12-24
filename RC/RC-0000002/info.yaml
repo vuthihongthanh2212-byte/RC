@@ -1,0 +1,49 @@
+id: RC-0000002
+title: "Chia một hàng thành hai hàng (Bổ đề 1)"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 2, Bổ đề 1 và đoạn về F_n"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Khi mọi ô trong một hàng đều được chia bốn, các mảnh sắp xếp thế nào?"
+claim:
+  - "{κfᵢ : κ ∈ R, 1 ≤ i ≤ 4} = f₁R ∪ f₂R, nửa trên và nửa dưới của dải."
+  - "Tập F_n mọi mảnh mức n là hợp rời của các hàng."
+  - "Mỗi mảnh xác định duy nhất phần tử của Γ_α và từ sinh ra nó."
+
+reasoning: "Tính tường minh κfᵢ thành f₁ hoặc f₂ hợp với một phần tử của R, rồi quy nạp theo mức."
+
+formalization:
+  file: "SlidingTiles/RC0000002.lean"
+  sha256: "9d0f620e3e2ce4767f7e7104f19fa0d7932a9325caa6651a5d2cd63ad68e8da0"
+  namespace: "SlidingIFS"
+  theorems:
+    - "mem_GammaGroup"
+    - "lemma_1"
+    - "lemma_1_heights"
+    - "level_eq_rows"
+    - "rows_unique"
+    - "level_word_injective"
+
+depends_on:
+  - RC-0000001
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000002/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "Các hàng được đánh số bằng số nguyên k (hàm `rowMap`) thay cho cặp (m, w) trong bài."
+
+possible_extensions: "Tìm các họ ô khác có cùng tính chất chia hàng."

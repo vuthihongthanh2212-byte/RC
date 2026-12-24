@@ -1,0 +1,18 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000002.lean:378:0: 'SlidingIFS.lemma_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000002.lean:379:0: 'SlidingIFS.level_eq_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000002.lean:380:0: 'SlidingIFS.rows_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.mem_GammaGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.lemma_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.lemma_1_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.level_eq_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.rows_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.level_word_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: 9d0f620e3e2ce4767f7e7104f19fa0d7932a9325caa6651a5d2cd63ad68e8da0  SlidingTiles/RC0000002.lean
