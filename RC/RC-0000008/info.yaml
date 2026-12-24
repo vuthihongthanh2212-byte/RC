@@ -1,0 +1,52 @@
+id: RC-0000008
+title: "Quỹ đạo của e₀ và cấp nhân của −2 (Bổ đề 7)"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 3, Bổ đề 7"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Quỹ đạo e ↦ −2e bắt đầu từ e₀ = 8α/3 có bao nhiêu điểm?"
+claim:
+  - "Với q = 2^k m, m lẻ: quỹ đạo có L(q) = ord_{3m}(−2) + max(k−3, 0) điểm."
+  - "Tiền chu kỳ là s = max(k−3, 0), chu kỳ là P = ord_{3m}(−2)."
+  - "α vô tỉ: mọi e_j khác nhau."
+
+reasoning: "Đưa đẳng thức trên đường tròn về tính chia hết của số nguyên, tách phần 2, phần 3 và phần m."
+
+formalization:
+  file: "SlidingTiles/RC0000008.lean"
+  sha256: "a4daa9fa0a933806430ee42e8b5fa16ed0e7e04411262fed6863338e941cc098"
+  namespace: "SlidingIFS"
+  theorems:
+    - "orbit_coincidence"
+    - "lemma_7"
+    - "orbit_irrational"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+  - RC-0000003
+  - RC-0000004
+  - RC-0000005
+  - RC-0000006
+  - RC-0000007
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000008/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "q được cho qua cặp (k, m) với m lẻ và p nguyên tố cùng nhau với 2^k m."
+
+possible_extensions: "Độ lớn trung bình của L(q)."

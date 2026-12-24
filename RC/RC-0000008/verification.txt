@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000008.lean:206:0: 'SlidingIFS.lemma_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000008.lean:207:0: 'SlidingIFS.orbit_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.orbit_coincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.lemma_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.orbit_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: a4daa9fa0a933806430ee42e8b5fa16ed0e7e04411262fed6863338e941cc098  SlidingTiles/RC0000008.lean
