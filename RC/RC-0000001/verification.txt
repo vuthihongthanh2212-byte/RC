@@ -1,0 +1,18 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000001.lean:1161:0: 'SlidingIFS.finite_type_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000001.lean:1162:0: 'SlidingIFS.irrational_attractor_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000001.lean:1163:0: 'SlidingIFS.attractor_neighbor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000001.lean:1164:0: 'SlidingIFS.infinitely_many_segment_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.attractor_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.vertical_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.top_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.bottom_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.finite_type_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: 353bdde1e41d786d2545955c30bb63b6c17370c62ec142a7e434fa60ffacccbf  SlidingTiles/RC0000001.lean

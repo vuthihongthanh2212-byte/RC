@@ -1,0 +1,50 @@
+id: RC-0000001
+title: "Tam giác trượt: attractor, dải, đỉnh, đáy và tính hữu hạn kiểu"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 1, công thức (2), sự kiện (i) và (iii)"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Bốn ánh xạ affine f₁,…,f₄ phụ thuộc tham số thực α có xác định một ô K_α duy nhất không, ô đó nằm ở đâu, và khi nào nó hữu hạn kiểu?"
+claim:
+  - "Với mọi α thực, tồn tại duy nhất tập compact khác rỗng K_α bất biến qua f₁,…,f₄."
+  - "K_α nằm trong dải −1 ≤ y ≤ 0, chạm y = 0 chỉ tại đỉnh (2α/3, 0), chạm y = −1 đúng tại đáy [0,1] × {−1}."
+  - "Tập phép lân cận hữu hạn khi và chỉ khi α hữu tỉ."
+
+reasoning: "Định lý điểm bất động Banach trên không gian Hausdorff cho sự tồn tại. Lưới mẫu số 6q cho chiều hữu tỉ, một quỹ đạo đơn ánh các phép đối xứng cho chiều vô tỉ."
+
+formalization:
+  file: "SlidingTiles/RC0000001.lean"
+  sha256: "353bdde1e41d786d2545955c30bb63b6c17370c62ec142a7e434fa60ffacccbf"
+  namespace: "SlidingIFS"
+  theorems:
+    - "attractor_exists_unique"
+    - "vertical_projection"
+    - "top_fiber"
+    - "bottom_fiber"
+    - "finite_type_iff_rational"
+
+depends_on: []
+derived_from:
+  - "https://github.com/vuthihongthanh2212-byte/RC-000005-RIS-M0 (commit 80805b4383243f3a88a8bd0c123ae924c832f90f)"
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000001/verification.txt"
+
+provenance:
+  formalized_by: "Dr.rer.nat Duymt và F-Group (kho RC-000005-RIS-M0)"
+  date: "2026-12-24"
+
+limitations:
+  - "Tệp Lean này không viết mới: chép nguyên văn từ kho RC-000005-RIS-M0 (commit 80805b4), chỉ đổi tên tệp."
+  - "`Neighbors` ở đây gồm cả ánh xạ đồng nhất; định nghĩa đúng như bài báo (u₁ ≠ v₁) nằm ở RC-0000010."
+
+possible_extensions: "Làm tương tự cho họ β tự do, không buộc β = −α/3."

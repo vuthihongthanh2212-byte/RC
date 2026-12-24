@@ -1,0 +1,32 @@
+# Lân cận trong của các ô tinh thể trượt
+
+Bản hình thức hóa Lean 4 của bài báo Mai The Duy, "Interior neighborhoods of sliding crystallographic tiles" (bản thảo, 9 trang, FPT University), chia thành các Research Capital (RC) đánh số từ RC-0000001.
+
+## Danh sách RC
+
+| RC | Nội dung | Vị trí trong bài | Lean |
+|---|---|---|---|
+| [RC-0000001](RC/RC-0000001/README.md) | Tam giác trượt: attractor, dải, đỉnh, đáy và tính hữu hạn kiểu | Mục 1, công thức (2), sự kiện (i) và (iii) | [RC0000001.lean](SlidingTiles/RC0000001.lean) |
+
+Mỗi RC có một commit và một git tag cùng tên. Mỗi thư mục `RC/RC-…` gồm `README.md`, `info.yaml` (vấn đề, khẳng định, lập luận, hình thức hóa, nguồn gốc, kiểm chứng, giới hạn, hướng mở rộng) và `verification.txt`.
+
+## Chạy lại
+
+Cần [elan](https://github.com/leanprover/elan). Phiên bản Lean và mathlib đã được cố định trong `lean-toolchain` và `lake-manifest.json`.
+
+```sh
+lake exe cache get
+lake build
+```
+
+Cuối mỗi tệp có lệnh `#print axioms`. Kết quả đúng chỉ gồm `propext`, `Classical.choice`, `Quot.sound`.
+
+## Ngoài phạm vi
+
+- Hình 1–3 và nhận xét có điều kiện của Hooley về căn nguyên thủy.
+- Phép kiểm tra bằng máy tính của bài với mọi q ≤ 48. Định lý 8 đã được chứng minh cho mọi q nên không cần đến nó.
+- Định lý 2 của Bandt cho ô tổng quát; ở đây công thức (1) được chứng minh cho họ K_α.
+
+## Tình trạng
+
+Lean kiểm chứng các chứng minh. Việc phát biểu Lean khớp với câu chữ của bài báo vẫn cần tác giả đọc và xác nhận. Kho chưa có giấy phép sử dụng.
