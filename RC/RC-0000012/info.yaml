@@ -1,0 +1,58 @@
+id: RC-0000012
+title: "Quy ước của Bandt: đúng L(q) lân cận"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 3, đoạn sau Hệ quả 9"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Nếu bỏ các lân cận chỉ chạm tại một điểm thì còn bao nhiêu lân cận trong?"
+claim:
+  - "Lân cận chỉ còn phụ thuộc độ lệch ở đáy, và có đúng L(q) lân cận trong."
+  - "Chỉ có một lân cận ⇔ q | 8."
+
+reasoning: "Giao qua đáy là đoạn thẳng, mọi giao khác qua đường là một điểm. Mỗi độ lệch ở đáy cho một lân cận riêng."
+
+formalization:
+  file: "SlidingTiles/RC0000012.lean"
+  sha256: "bec4eb02dc0452765a3414a41a86f2782c71253377e80c3052ded9003b9647e3"
+  namespace: "SlidingIFS"
+  theorems:
+    - "bandt_convention"
+    - "base_inter"
+    - "base_more"
+    - "down_single"
+    - "up_single"
+    - "apex_single"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+  - RC-0000003
+  - RC-0000004
+  - RC-0000005
+  - RC-0000006
+  - RC-0000007
+  - RC-0000008
+  - RC-0000009
+  - RC-0000010
+  - RC-0000011
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000012/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "\"Nhiều hơn một điểm chung\" được dùng đúng như câu chữ của bài."
+
+possible_extensions: "Quy ước này cho các ô có biên phân dạng."

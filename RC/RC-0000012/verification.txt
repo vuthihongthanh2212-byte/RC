@@ -1,0 +1,16 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000012.lean:171:0: 'SlidingIFS.bandt_convention' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.bandt_convention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.base_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.base_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.down_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.up_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.apex_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: bec4eb02dc0452765a3414a41a86f2782c71253377e80c3052ded9003b9647e3  SlidingTiles/RC0000012.lean

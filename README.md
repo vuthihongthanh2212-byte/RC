@@ -17,6 +17,7 @@ Bản hình thức hóa Lean 4 của bài báo Mai The Duy, "Interior neighborho
 | [RC-0000009](RC/RC-0000009/README.md) | Số lân cận trong ν(α) (Định lý 8, Hệ quả 9, Bảng 1) | Định lý 8, Hệ quả 9, Bảng 1 và đoạn về mẫu số nguyên tố | [RC0000009.lean](SlidingTiles/RC0000009.lean) |
 | [RC-0000010](RC/RC-0000010/README.md) | Số ánh xạ lân cận (Mệnh đề 10) | Mục 3, Mệnh đề 10 | [RC0000010.lean](SlidingTiles/RC0000010.lean) |
 | [RC-0000011](RC/RC-0000011/README.md) | Tần suất của các lân cận trong (Định lý 11) | Mục 3, Định lý 11 | [RC0000011.lean](SlidingTiles/RC0000011.lean) |
+| [RC-0000012](RC/RC-0000012/README.md) | Quy ước của Bandt: đúng L(q) lân cận | Mục 3, đoạn sau Hệ quả 9 | [RC0000012.lean](SlidingTiles/RC0000012.lean) |
 
 Mỗi RC có một commit và một git tag cùng tên. Mỗi thư mục `RC/RC-…` gồm `README.md`, `info.yaml` (vấn đề, khẳng định, lập luận, hình thức hóa, nguồn gốc, kiểm chứng, giới hạn, hướng mở rộng) và `verification.txt`.
 

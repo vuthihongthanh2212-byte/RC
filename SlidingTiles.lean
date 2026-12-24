@@ -9,3 +9,4 @@ import SlidingTiles.RC0000008
 import SlidingTiles.RC0000009
 import SlidingTiles.RC0000010
 import SlidingTiles.RC0000011
+import SlidingTiles.RC0000012
