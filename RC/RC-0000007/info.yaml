@@ -1,0 +1,52 @@
+id: RC-0000007
+title: "Các kiểu xuất hiện và một lân cận duy nhất (Mệnh đề 3 và 6)"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mệnh đề 3 và Mệnh đề 6"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Những kiểu nào thực sự xuất hiện, và khi nào mọi mảnh trong có cùng lân cận?"
+claim:
+  - "Hai mảnh trong có cùng lân cận khi và chỉ khi có cùng kiểu."
+  - "Các kiểu xuất hiện đúng là (e₀, e_j) và (e_j, e₀) với j ≥ 1."
+  - "Nếu phép chia bắc cầu trên mọi mức đủ lớn thì mọi mảnh trong có cùng lân cận."
+
+reasoning: "Quy tắc thước kẻ cho biết các kiểu có thể có. Mọi kiểu đều xuất hiện trong một đĩa nhỏ bất kỳ bên trong K_α."
+
+formalization:
+  file: "SlidingTiles/RC0000007.lean"
+  sha256: "a9cc4b58f94869ae3043877708846af3032d3719b5921c03294e8339aa9741c1"
+  namespace: "SlidingIFS"
+  theorems:
+    - "proposition_6"
+    - "types_occur"
+    - "interior_type"
+    - "proposition_3"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+  - RC-0000003
+  - RC-0000004
+  - RC-0000005
+  - RC-0000006
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000007/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "Mệnh đề 3 được chứng minh cho họ K_α, qua độ lệch, thay vì qua lập luận từ (wu)^r của bài."
+
+possible_extensions: "Mệnh đề 3 cho mọi ô tinh thể hữu hạn kiểu."
