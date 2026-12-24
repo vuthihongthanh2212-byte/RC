@@ -46,4 +46,6 @@ Lean kiểm chứng các chứng minh. Việc phát biểu Lean khớp với câ
 
 Kho dùng giấy phép [Apache 2.0](LICENSE). Bản quyền © 2026 Mai Thế Duy.
 
+Riêng mã Lean của [RC-0000001](RC/RC-0000001/README.md), lấy từ kho [RC-000005-RIS-M0](https://github.com/vuthihongthanh2212-byte/RC-000005-RIS-M0): bản quyền © 2026 Dr.rer.nat Duymt và F-Group. F-Group gồm có: TS. Vũ Thị Hồng Thanh, Dr.rer.nat Duymt, TS. Nguyễn Việt Hùng.
+
 Giấy phép áp dụng cho cả 12 RC, kể cả các phiên bản tại tag RC-0000001 đến RC-0000012, được gắn trước khi tệp `LICENSE` được thêm vào kho.

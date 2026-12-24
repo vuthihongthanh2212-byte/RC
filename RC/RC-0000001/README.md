@@ -44,3 +44,9 @@ Xem [verification.txt](verification.txt). Chạy lại: `lake build SlidingTiles
 ## Hướng mở rộng
 
 Làm tương tự cho họ β tự do, không buộc β = −α/3.
+
+## Tác giả và bản quyền
+
+Mã Lean của RC này lấy từ kho [RC-000005-RIS-M0](https://github.com/vuthihongthanh2212-byte/RC-000005-RIS-M0): bản quyền © 2026 Dr.rer.nat Duymt và F-Group. F-Group gồm có: TS. Vũ Thị Hồng Thanh, Dr.rer.nat Duymt, TS. Nguyễn Việt Hùng.
+
+Giấy phép: [Apache 2.0](../../LICENSE).
