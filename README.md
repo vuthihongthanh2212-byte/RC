@@ -40,4 +40,10 @@ Cuối mỗi tệp có lệnh `#print axioms`. Kết quả đúng chỉ gồm `p
 
 ## Tình trạng
 
-Lean kiểm chứng các chứng minh. Việc phát biểu Lean khớp với câu chữ của bài báo vẫn cần tác giả đọc và xác nhận. Kho chưa có giấy phép sử dụng.
+Lean kiểm chứng các chứng minh. Việc phát biểu Lean khớp với câu chữ của bài báo vẫn cần tác giả đọc và xác nhận.
+
+## Giấy phép
+
+Kho dùng giấy phép [Apache 2.0](LICENSE). Bản quyền © 2026 Mai Thế Duy.
+
+Giấy phép áp dụng cho cả 12 RC, kể cả các phiên bản tại tag RC-0000001 đến RC-0000012, được gắn trước khi tệp `LICENSE` được thêm vào kho.
