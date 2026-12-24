@@ -1,0 +1,18 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000006.lean:396:0: 'SlidingIFS.formula_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000006.lean:397:0: 'SlidingIFS.lemma_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.formula_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.lemma_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.meets_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.meets_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.meets_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.meets_apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.level_iff_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: a34447bb5a81143c3225c76fa98b269598c99a2ecad748f01e37d3505e00ed6d  SlidingTiles/RC0000006.lean

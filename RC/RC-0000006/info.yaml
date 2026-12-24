@@ -1,0 +1,53 @@
+id: RC-0000006
+title: "Lân cận của một mảnh trong được xác định bởi kiểu (Bổ đề 5)"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 1, công thức (1); Mục 3, Bổ đề 5"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Một mảnh nằm trong int K_α có đúng những lân cận nào?"
+claim:
+  - "N_{vw} = N_w với mọi từ v và mọi mảnh trong K_w."
+  - "Lân cận của mảnh kiểu (a, b) là danh sách tường minh trong Bổ đề 5."
+
+reasoning: "Mọi mảnh chạm mảnh trong đều thuộc K_α nhờ RC-0000003. Chỉ hàng của mảnh và hai hàng kề có thể chạm nó."
+
+formalization:
+  file: "SlidingTiles/RC0000006.lean"
+  sha256: "a34447bb5a81143c3225c76fa98b269598c99a2ecad748f01e37d3505e00ed6d"
+  namespace: "SlidingIFS"
+  theorems:
+    - "formula_1"
+    - "lemma_5"
+    - "meets_down"
+    - "meets_up"
+    - "meets_base"
+    - "meets_apex"
+    - "level_iff_coset"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+  - RC-0000003
+  - RC-0000004
+  - RC-0000005
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000006/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "Các lân cận cùng hàng được mô tả bằng điều kiện giao, như trong bài; danh sách cụ thể cho |α| < 1/2 ở RC-0000010."
+
+possible_extensions: "Mô tả đầy đủ lân cận cùng hàng khi |α| lớn."
