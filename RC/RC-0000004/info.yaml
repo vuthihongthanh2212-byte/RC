@@ -1,0 +1,50 @@
+id: RC-0000004
+title: "Độ lệch của các đường và quy tắc thước kẻ (Bổ đề 2)"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 2, Bổ đề 2 và công thức (3)"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Hai hàng kề nhau lệch nhau bao nhiêu, và độ lệch đổi ra sao khi chia tiếp?"
+claim:
+  - "Đường mới có độ lệch 4c = 8α/3; đường cũ có độ lệch e nhận độ lệch −2e (mod 1)."
+  - "Đường ở độ cao −k2⁻ⁿ có độ lệch e_j, với 2^j là lũy thừa lớn nhất của 2 chia hết k."
+
+reasoning: "Tính f₁⁻¹f₂ và f₂⁻¹τf₁, rồi quy nạp theo mức."
+
+formalization:
+  file: "SlidingTiles/RC0000004.lean"
+  sha256: "fc8c9b263bfa0c26253da0370dd36b7da03078fd541c40d95ac934bf56aa5d17"
+  namespace: "SlidingIFS"
+  theorems:
+    - "lemma_2_new"
+    - "lemma_2_old"
+    - "consecutive"
+    - "ruler"
+    - "off_integer_line"
+    - "off_integer_line'"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+  - RC-0000003
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000004/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "Độ lệch được biểu diễn trong `AddCircle (1:ℝ)`, tức ℝ/ℤ."
+
+possible_extensions: "Quy tắc e ↦ −2e cho các hệ có hệ số co khác 1/2."
