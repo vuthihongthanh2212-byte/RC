@@ -1,0 +1,50 @@
+id: RC-0000003
+title: "K_α lát mặt phẳng theo nhóm p2 với mọi α"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 1, sự kiện (ii)"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Các ô g(K_α), g ∈ Γ_α, có phủ kín mặt phẳng mà không chồng nhau không?"
+claim:
+  - "Với mọi α thực, các ô g(K_α) phủ mặt phẳng và hai ô khác nhau có phần trong rời nhau."
+  - "K_α là bao đóng của phần trong của nó."
+  - "Một mảnh không chạm phần trong của mảnh khác cùng mức."
+
+reasoning: "Phủ: các mảnh mức cao trù mật và họ ô hữu hạn địa phương. Không chồng: gần điểm (1/2, −1) chỉ có một ô phủ, và bức tranh đó lặp lại ở mọi nơi, mọi mức."
+
+formalization:
+  file: "SlidingTiles/RC0000003.lean"
+  sha256: "d1904a32630b4491ac43cb2e3dfd8d025ebb22bc13ac4d3ce6352684454ec84c"
+  namespace: "SlidingIFS"
+  theorems:
+    - "tiling"
+    - "K_interior_nonempty"
+    - "K_regular"
+    - "level_interior_disjoint"
+    - "gam_eq_id"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000003/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "Bài báo trích sự kiện này từ bản thảo [4]. Chứng minh ở đây là chứng minh độc lập, không phải bản chuyển của [4]."
+  - "Không khẳng định biên có độ đo không."
+
+possible_extensions: "Chứng minh K_α đồng phôi với đĩa đóng cho những α nào."

@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000003.lean:552:0: 'SlidingIFS.tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000003.lean:553:0: 'SlidingIFS.K_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000003.lean:554:0: 'SlidingIFS.level_interior_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.K_interior_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.K_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.level_interior_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.gam_eq_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: d1904a32630b4491ac43cb2e3dfd8d025ebb22bc13ac4d3ce6352684454ec84c  SlidingTiles/RC0000003.lean
