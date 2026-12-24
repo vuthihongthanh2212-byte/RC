@@ -1,0 +1,48 @@
+id: RC-0000005
+title: "Khi nào phép chia có tính bắc cầu (Định lý 4)"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Mục 2, Định lý 4"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "Nhóm đối xứng của lát phẳng đã chia có còn tác động bắc cầu lên các mảnh không?"
+claim:
+  - "Phép chia bắc cầu trên mức n khi và chỉ khi mọi đường ở mức đó có cùng độ lệch."
+  - "α = p/q tối giản: bắc cầu trên mọi mức ⇔ q | 4; trên mọi mức n ≥ 2 ⇔ q | 8."
+  - "α vô tỉ: không bắc cầu trên mức n ≥ 1 nào."
+
+reasoning: "Phép đối xứng đưa hàng thành hàng và giữ độ lệch. Ngược lại, khi các độ lệch bằng nhau thì dựng được phép đối xứng cần tìm."
+
+formalization:
+  file: "SlidingTiles/RC0000005.lean"
+  sha256: "5461d012355a8a6f9e9b7c32312bbd3396cef4fd1bdeb3b3119df70c783bb0dc"
+  namespace: "SlidingIFS"
+  theorems:
+    - "transitive_iff_offsets"
+    - "theorem_4"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+  - RC-0000003
+  - RC-0000004
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000005/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "Tính bắc cầu xét đúng theo định nghĩa của bài: các ánh xạ X ↦ ±X + v."
+
+possible_extensions: "Câu hỏi mở của bài: ô tinh thể nào có phép chia bắc cầu?"

@@ -10,6 +10,7 @@ Bản hình thức hóa Lean 4 của bài báo Mai The Duy, "Interior neighborho
 | [RC-0000002](RC/RC-0000002/README.md) | Chia một hàng thành hai hàng (Bổ đề 1) | Mục 2, Bổ đề 1 và đoạn về F_n | [RC0000002.lean](SlidingTiles/RC0000002.lean) |
 | [RC-0000003](RC/RC-0000003/README.md) | K_α lát mặt phẳng theo nhóm p2 với mọi α | Mục 1, sự kiện (ii) | [RC0000003.lean](SlidingTiles/RC0000003.lean) |
 | [RC-0000004](RC/RC-0000004/README.md) | Độ lệch của các đường và quy tắc thước kẻ (Bổ đề 2) | Mục 2, Bổ đề 2 và công thức (3) | [RC0000004.lean](SlidingTiles/RC0000004.lean) |
+| [RC-0000005](RC/RC-0000005/README.md) | Khi nào phép chia có tính bắc cầu (Định lý 4) | Mục 2, Định lý 4 | [RC0000005.lean](SlidingTiles/RC0000005.lean) |
 
 Mỗi RC có một commit và một git tag cùng tên. Mỗi thư mục `RC/RC-…` gồm `README.md`, `info.yaml` (vấn đề, khẳng định, lập luận, hình thức hóa, nguồn gốc, kiểm chứng, giới hạn, hướng mở rộng) và `verification.txt`.
 
