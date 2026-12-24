@@ -1,0 +1,24 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000009.lean:269:0: 'SlidingIFS.theorem_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000009.lean:270:0: 'SlidingIFS.theorem_8_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000009.lean:271:0: 'SlidingIFS.corollary_9_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000009.lean:272:0: 'SlidingIFS.corollary_9_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000009.lean:273:0: 'SlidingIFS.corollary_9_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000009.lean:274:0: 'SlidingIFS.table_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000009.lean:275:0: 'SlidingIFS.prime_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.theorem_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.theorem_8_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.corollary_9_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.corollary_9_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.corollary_9_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.table_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.intro_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.prime_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: fc76be382bb1da34302d0ccf5c77702c2627286972e4bc2d631f4f2bbd5b8a61  SlidingTiles/RC0000009.lean

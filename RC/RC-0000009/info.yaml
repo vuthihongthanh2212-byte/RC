@@ -1,0 +1,60 @@
+id: RC-0000009
+title: "Số lân cận trong ν(α) (Định lý 8, Hệ quả 9, Bảng 1)"
+type: theorem
+domain: fractal_geometry / self_affine_tiles
+
+source:
+  paper: "Mai The Duy, \"Interior neighborhoods of sliding crystallographic tiles\" (bản thảo, 9 trang, FPT University)"
+  location: "Định lý 8, Hệ quả 9, Bảng 1 và đoạn về mẫu số nguyên tố"
+  pdf_sha256: "a97bd2fc8e1d998c06bd7e374b26402b54e082ea7c63b511057ae050455e9b11"
+
+problem: "K_α có bao nhiêu lân cận trong?"
+claim:
+  - "ν(α) = 2L(q) − 1 nếu k ≤ 3 và 2L(q) − 2 nếu k ≥ 4, không phụ thuộc p; α vô tỉ cho vô hạn lân cận."
+  - "ν(p/q) = 1 ⇔ q | 8; q ≤ 2^{L(q)+2}; với mỗi C chỉ hữu hạn q có ν ≤ C."
+  - "Cả 15 cột của Bảng 1 đều đúng."
+  - "m > 3 nguyên tố: ν(p/m) đạt cực đại 2m − 3 ⇔ −2 là căn nguyên thủy modulo m."
+
+reasoning: "Đếm các cặp ở Mệnh đề 6 bằng quỹ đạo ở Bổ đề 7."
+
+formalization:
+  file: "SlidingTiles/RC0000009.lean"
+  sha256: "fc76be382bb1da34302d0ccf5c77702c2627286972e4bc2d631f4f2bbd5b8a61"
+  namespace: "SlidingIFS"
+  theorems:
+    - "theorem_8"
+    - "theorem_8_irrational"
+    - "corollary_9_i"
+    - "corollary_9_ii"
+    - "corollary_9_finite"
+    - "table_1"
+    - "intro_values"
+    - "prime_denominator"
+
+depends_on:
+  - RC-0000001
+  - RC-0000002
+  - RC-0000003
+  - RC-0000004
+  - RC-0000005
+  - RC-0000006
+  - RC-0000007
+  - RC-0000008
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry: 0
+  evidence: "RC/RC-0000009/verification.txt"
+
+provenance:
+  formalized_by: "Claude (Anthropic), theo yêu cầu của VU THI HONG THANH"
+  date: "2026-12-24"
+
+limitations:
+  - "Hệ quả 9 (ii) viết dạng tương đương không có logarit."
+  - "Kết quả có điều kiện của Hooley (giả thuyết Riemann suy rộng) không được hình thức hóa."
+
+possible_extensions: "Có vô hạn số nguyên tố m với ν(1/m) = 2m − 3 không? (giả thuyết Artin)"

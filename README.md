@@ -14,6 +14,7 @@ Bản hình thức hóa Lean 4 của bài báo Mai The Duy, "Interior neighborho
 | [RC-0000006](RC/RC-0000006/README.md) | Lân cận của một mảnh trong được xác định bởi kiểu (Bổ đề 5) | Mục 1, công thức (1); Mục 3, Bổ đề 5 | [RC0000006.lean](SlidingTiles/RC0000006.lean) |
 | [RC-0000007](RC/RC-0000007/README.md) | Các kiểu xuất hiện và một lân cận duy nhất (Mệnh đề 3 và 6) | Mệnh đề 3 và Mệnh đề 6 | [RC0000007.lean](SlidingTiles/RC0000007.lean) |
 | [RC-0000008](RC/RC-0000008/README.md) | Quỹ đạo của e₀ và cấp nhân của −2 (Bổ đề 7) | Mục 3, Bổ đề 7 | [RC0000008.lean](SlidingTiles/RC0000008.lean) |
+| [RC-0000009](RC/RC-0000009/README.md) | Số lân cận trong ν(α) (Định lý 8, Hệ quả 9, Bảng 1) | Định lý 8, Hệ quả 9, Bảng 1 và đoạn về mẫu số nguyên tố | [RC0000009.lean](SlidingTiles/RC0000009.lean) |
 
 Mỗi RC có một commit và một git tag cùng tên. Mỗi thư mục `RC/RC-…` gồm `README.md`, `info.yaml` (vấn đề, khẳng định, lập luận, hình thức hóa, nguồn gốc, kiểm chứng, giới hạn, hướng mở rộng) và `verification.txt`.
 
