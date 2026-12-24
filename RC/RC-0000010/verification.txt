@@ -1,0 +1,16 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build    (build cả kho; trích các dòng của tệp này)
+SlidingTiles/RC0000010.lean:658:0: 'SlidingIFS.proposition_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+SlidingTiles/RC0000010.lean:659:0: 'SlidingIFS.neighbor_map_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+Quét tiên đề các định lý nêu trong RC này:
+'SlidingIFS.proposition_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.neighbor_map_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.K_subset_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.K_subset_Q'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.neighborMaps_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256: 51813c160926427690c1436607808383edadc47e0bf8addb73177c08ab16d927  SlidingTiles/RC0000010.lean
